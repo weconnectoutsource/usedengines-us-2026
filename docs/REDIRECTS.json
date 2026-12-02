@@ -1,0 +1,14 @@
+{
+  "/thank-you": "/thankyou.php",
+  "/thank-you/": "/thankyou.php",
+  "/about-us": "/aboutus",
+  "/contact-us": "/contact",
+  "/privacy-policy": "/policies.php",
+  "/warranty-policy": "/warranty",
+  "/used-ford-transmissions-for-sale": "/used-ford-transmissions",
+  "/used-chevy-transmissions-for-sale": "/used-chevy-transmissions",
+  "/used-dodge-transmissions-for-sale": "/used-dodge-transmissions",
+  "/used-nissan-altima-cvt-transmission-for-sale": "/used-nissan-altima-cvt-transmission",
+  "/used-5-7-hemi-engine-for-sale": "/used-5-7-hemi-engine",
+  "/index.php": "/"
+}

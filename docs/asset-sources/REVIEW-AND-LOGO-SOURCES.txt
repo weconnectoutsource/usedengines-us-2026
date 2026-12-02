@@ -1,0 +1,43 @@
+USED ENGINES INC. — RATING AND LOGO SOURCES
+28 November 2026
+
+TRUSTPILOT
+
+Displayed snapshot: 4.6 out of 5; 548 reviews.
+Profile and rating source:
+https://www.trustpilot.com/review/usedengines.us
+
+The existing individual review summaries beneath the badges remain attributed
+to Trustpilot, with their original November 25, 2026 snapshot date.
+
+GOOGLE
+
+Displayed published snapshot: 4.5 out of 5.
+Score source: the company's quote page, which presents this as its Google rating:
+https://www.usedengines-transmissions.com/get-a-quote
+
+Badge destination, retained from the existing Google-review integration:
+https://maps.google.com/?cid=4357456999953920026
+
+The displayed Google score was obtained from the company-published quote page,
+not a live Google Places API response. A current Google review count was not
+verified and is therefore omitted. The score's source is recorded in the
+module and reflected in the badge's accessible description and title.
+
+LOGOS
+
+Trustpilot official black logo asset:
+https://cdn.trustpilot.net/brand-assets/4.3.0/logo-black.svg
+Saved locally as public/assets/trustpilot-logo.svg.
+
+Google official full-color wordmark asset:
+https://www.google.com/images/branding/google_wordmark/v1/1x/googlelogo_color_white_background_272x92dp.png
+Saved locally as public/assets/google-logo.png.
+
+The local logo files avoid depending on third-party image requests when the
+page is viewed. The update adds no live review API or automatic rating refresh.
+
+FUTURE UPDATES
+
+Review data is centralized in src/review-ratings.mjs. Verify new figures against
+the relevant platform before editing them, then build the website again.

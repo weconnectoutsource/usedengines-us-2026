@@ -1,0 +1,22 @@
+USED ENGINES INC. - COMPLETE WEBSITE DEVELOPER HANDOFF
+Prepared 2 December 2026
+
+All saved design updates have already been applied. Share this entire ZIP
+with your developer; no earlier update ZIPs or installer scripts are needed.
+
+For your developer:
+1. Read README.md for setup.
+2. Read DEVELOPER-HANDOFF.md for architecture, configuration and remaining work.
+3. Read QA-REPORT.md for the checks run on this assembled package.
+
+Quick preview: install/use Node.js 22 or later, open a terminal in this folder
+(the folder containing package.json), run npm start, then open:
+http://127.0.0.1:3000
+
+The source project has no third-party runtime dependencies.
+The dist folder is a prebuilt static preview; npm start is the preferred way
+to review the full site and test quote forms.
+
+Quote submissions currently save in test mode. The developer must complete
+CRM/email delivery and production setup before accepting real enquiries.
+See DEVELOPER-HANDOFF.md for remaining policy, manufacturer-logo and badge work.

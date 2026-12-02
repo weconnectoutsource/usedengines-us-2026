@@ -1,0 +1,38 @@
+node_modules/
+dist/
+private-data/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+
+# USEDENGINES_VISUAL_FIXES_START
+/.usedengines-visual-backups/
+/usedengines-visual-fixes/
+# USEDENGINES_VISUAL_FIXES_END
+
+# USEDENGINES_REDESIGN_START
+/.usedengines-redesign-backups/
+/usedengines-redesign-update/
+# USEDENGINES_REDESIGN_END
+
+# USEDENGINES_LAYOUT_START
+/.usedengines-layout-backups/
+/usedengines-layout-update/
+# USEDENGINES_LAYOUT_END
+
+# USEDENGINES_RATINGS_START
+/.usedengines-ratings-backups/
+/usedengines-ratings-update/
+# USEDENGINES_RATINGS_END
+
+# USEDENGINES_USP_START
+/.usedengines-usp-backups/
+/usedengines-usp-update/
+# USEDENGINES_USP_END
+
+# USEDENGINES_CONVERSION_START
+/.usedengines-conversion-backups/
+/usedengines-conversion-update/
+# USEDENGINES_CONVERSION_END

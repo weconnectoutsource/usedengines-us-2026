@@ -1,0 +1,96 @@
+{
+  "checkedAt": "2026-11-28",
+  "repository": "https://github.com/payrexx/payment-logos",
+  "license": "CC0-1.0 (repository artwork); payment brand trademarks remain with their owners",
+  "assets": [
+    {
+      "name": "visa",
+      "path": "public/assets/brand/visa.svg",
+      "source": "https://raw.githubusercontent.com/payrexx/payment-logos/main/assets/card-icons/card_visa.svg",
+      "bytes": 868,
+      "sha256": "2611d6b65da6ee14e225d8511c76889522ec719cc104059289f3b591cb7379b9",
+      "viewBox": "0 0 120 80",
+      "width": "120",
+      "height": "80"
+    },
+    {
+      "name": "mastercard",
+      "path": "public/assets/brand/mastercard.svg",
+      "source": "https://raw.githubusercontent.com/payrexx/payment-logos/main/assets/card-icons/card_mastercard.svg",
+      "bytes": 949,
+      "sha256": "e8517933b48525a086ea78b8f309783d22ea3690a89cca5250171d3461313919",
+      "viewBox": "0 0 120 80",
+      "width": "120",
+      "height": "80"
+    },
+    {
+      "name": "discover",
+      "path": "public/assets/brand/discover.svg",
+      "source": "https://raw.githubusercontent.com/payrexx/payment-logos/main/assets/card-icons/card_discover.svg",
+      "bytes": 5159,
+      "sha256": "27cc840e933f86c30109ce8db2610834159db18cae4c18414457c608060c4fa8",
+      "viewBox": "0 0 120 80",
+      "width": "120px",
+      "height": "80px"
+    },
+    {
+      "name": "amex",
+      "path": "public/assets/brand/amex.svg",
+      "source": "https://raw.githubusercontent.com/payrexx/payment-logos/main/assets/card-icons/card_american-express.svg",
+      "bytes": 1469,
+      "sha256": "cf7aa374aca888cb30f222425883b49f01b80e187bbfa31ae53da724c2827eed",
+      "viewBox": "0 0 120 80",
+      "width": "120",
+      "height": "80"
+    },
+    {
+      "name": "paypal",
+      "path": "public/assets/brand/paypal.svg",
+      "source": "https://raw.githubusercontent.com/payrexx/payment-logos/main/assets/card-icons/card_paypal.svg",
+      "bytes": 4027,
+      "sha256": "1c8eab32a1a87950c76fcff26db7b1b70b0b0030b138936010b6fe44c4b3f791",
+      "viewBox": "0 0 120 80",
+      "width": "120",
+      "height": "80"
+    }
+  ],
+  "companyFavicon": {
+    "source": "Existing user-supplied public/assets/logo-black.png",
+    "sourceSha256": "b74af2ae1476ee9b0a3686eda76e80e12a842f5e6d35254eb80c9cde8539013d",
+    "sourceDimensions": [
+      1930,
+      815
+    ],
+    "presentation": "Code-native SVG displays the unmodified company car/wrench emblem within its original bitmap using a nested SVG viewport, on a white rounded square. PNG/ICO assets are deterministic renders of that SVG.",
+    "cropViewBox": "380 10 1205 520",
+    "files": [
+      {
+        "path": "public/assets/brand/apple-touch-icon.png",
+        "bytes": 9167,
+        "sha256": "c1466b309598e8565a403c6e0dcd6f78a61ee2c24b67579c0b0b6d6d1280708c"
+      },
+      {
+        "path": "public/assets/brand/favicon-16.png",
+        "bytes": 381,
+        "sha256": "1dcad909b6a86b254b555b725d7bf4efce9b2cb719314e09befb8817d7c6f601"
+      },
+      {
+        "path": "public/assets/brand/favicon-32.png",
+        "bytes": 889,
+        "sha256": "5435a4b23d1e3247d6c866b3dedd4f04a9e9af2f7619f577df6d38a1af1c0b75"
+      },
+      {
+        "path": "public/assets/brand/favicon-64.png",
+        "bytes": 2486,
+        "sha256": "7e01bfdecd5393edb9415fd0843f409ca87eae4d51d97d3c20460668975e62ea"
+      },
+      {
+        "path": "public/assets/brand/favicon.ico",
+        "bytes": 22382,
+        "sha256": "0de46fb3984fb8b3f12a3634220d96c6b64d6089c2eb3db7cd961cb61acdffc3"
+      }
+    ],
+    "svgSource": null,
+    "svgSourceStatus": "Intermediate source not present in saved update archive. Original company logo and rendered PNG/ICO files are included."
+  }
+}

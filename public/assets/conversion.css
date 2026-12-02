@@ -1,0 +1,133 @@
+/* Benefit banner, calling points and trust branding — 28 November 2026. */
+.ue-usp-ticker { position: relative; overflow: hidden; background: #071321; color: #d8e4f2; }
+.ue-ticker-viewport { overflow: hidden; }
+.ue-ticker-track { display: flex; width: 100%; }
+.ue-ticker-group { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 30px; list-style: none; margin: 0; padding: 12px 24px; width: 100%; }
+.ue-ticker-group li { display: inline-flex; align-items: center; gap: 10px; min-width: 0; font-size: .875rem; line-height: 1.5; }
+.ue-ticker-group li > span { display: inline-flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.ue-ticker-group strong { font-weight: 750; color: #fff; }
+.ue-ticker-detail { color: #c0d0e2; font-size: .8125rem; }
+.ue-ticker-group .icon { width: 18px; height: 18px; color: #ff995f; }
+.ue-ticker-copy { display: none; }
+.ue-usp-ticker.is-running .ue-ticker-viewport { padding-right: 44px; }
+.ue-usp-ticker.is-running .ue-ticker-track { width: max-content; animation: ue-benefits-right 70s linear infinite; will-change: transform; }
+.ue-usp-ticker.is-running .ue-ticker-group { flex: 0 0 auto; width: max-content; min-width: 100vw; flex-wrap: nowrap; justify-content: space-around; gap: 42px; padding: 10px 21px; }
+.ue-usp-ticker.is-running .ue-ticker-group li,
+.ue-usp-ticker.is-running .ue-ticker-group li > span { flex-wrap: nowrap; white-space: nowrap; }
+.ue-usp-ticker.is-running .ue-ticker-copy { display: flex; }
+.ue-usp-ticker.is-paused .ue-ticker-track,
+.ue-ticker-viewport:focus-within .ue-ticker-track,
+.ue-page-hidden .ue-ticker-track { animation-play-state: paused; }
+.ue-ticker-toggle { position: absolute; z-index: 2; inset: 0 0 0 auto; display: grid; place-items: center; width: 44px; padding: 0; border-left: 1px solid #ffffff24; background: #0a1a2b; color: #dce8f6; }
+.ue-ticker-toggle:hover { background: #19334e; }
+.ue-ticker-toggle:focus-visible { outline: 2px solid #ff995f; outline-offset: -4px; }
+.ue-ticker-viewport:focus-visible { outline: 2px solid #ff995f; outline-offset: -3px; }
+.ue-ticker-toggle .ue-ticker-play { display: none; }
+.ue-ticker-toggle[aria-pressed="true"] .ue-ticker-pause { display: none; }
+.ue-ticker-toggle[aria-pressed="true"] .ue-ticker-play { display: block; }
+@keyframes ue-benefits-right { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+@media (hover: hover) { .ue-usp-ticker:hover .ue-ticker-track { animation-play-state: paused; } }
+
+/* Reusable, contextual call points between sections. */
+.ue-call-ribbon { display: flex; align-items: center; justify-content: space-between; gap: 22px; margin: 32px auto 0; padding: 25px 28px; border: 1px solid #d8e5f5; border-radius: 16px; background: linear-gradient(110deg, #f0f5ff, #f8fbff); }
+.ue-call-ribbon > div { min-width: 0; }
+.ue-call-ribbon .ue-call-ribbon-title { margin: 0 0 4px; color: #0b1f36; font-size: 1.2rem; font-weight: 800; line-height: 1.3; letter-spacing: -.025em; }
+.ue-call-ribbon p { margin: 0; font-size: 1rem; color: #4b627b; line-height: 1.5; }
+.ue-call-ribbon .btn { flex-shrink: 0; min-height: 46px; font-size: .9375rem; }
+.ue-call-ribbon--compact { padding: 20px 22px; margin-top: 24px; }
+.product-card .product-call,
+.category-card .category-call { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 44px; padding: 10px 15px; margin-top: 9px; color: #173f7c; background: #ffffffc4; border: 1px solid #b8cde9; border-radius: 8px; font-size: .875rem; font-weight: 750; line-height: 1.4; text-align: center; }
+.product-card .product-call { width: 100%; }
+.category-card .category-call { margin-left: 8px; }
+.product-card .product-call .icon,
+.category-card .category-call .icon { width: 18px; height: 18px; }
+.product-card .product-call:hover,
+.category-card .category-call:hover { color: #0e3470; background: #fff; border-color: #5081c2; }
+.ue-floating-call { position: fixed; z-index: 40; right: 22px; bottom: 22px; display: flex; align-items: center; gap: 11px; padding: 12px 17px; border: 1px solid #fff7; border-radius: 100px; background: #ff702e; color: #0b1a2b; box-shadow: 0 9px 30px #07172735; transition: box-shadow .2s, background .2s; }
+.ue-floating-call > .icon { width: 23px; height: 23px; }
+.ue-floating-call span { display: flex; flex-direction: column; }
+.ue-floating-call small { font-size: .75rem; font-weight: 650; line-height: 1.3; }
+.ue-floating-call strong { font-size: 1rem; font-weight: 850; line-height: 1.4; }
+.ue-floating-call:hover { background: #ff884a; box-shadow: 0 11px 34px #07172750; }
+.ue-floating-call:focus-visible { outline: 3px solid #2860db; outline-offset: 3px; }
+
+/* Give the final quote section meaningful content alongside its full form. */
+.final-cta > .split { align-items: stretch; gap: clamp(30px, 4vw, 60px); }
+.ue-closing-copy { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 21px; padding-block: 8px; min-width: 0; }
+.final-cta .ue-closing-copy h2 { max-width: 18ch; margin: 0; }
+.final-cta .ue-closing-copy .eyebrow { margin-bottom: 13px; }
+.final-cta .ue-closing-copy .ue-closing-intro { font-size: 1.0625rem; line-height: 1.65; margin: 0; }
+.ue-closing-benefits { list-style: none; padding: 0; margin: 0; display: grid; width: 100%; gap: 0; }
+.ue-closing-benefits li { display: flex; align-items: flex-start; gap: 13px; padding: 16px 0; border-top: 1px solid #c5ddf329; }
+.ue-closing-icon { display: grid; place-items: center; width: 39px; height: 39px; flex-shrink: 0; border-radius: 10px; color: #ff9b66; background: #ffffff0c; border: 1px solid #ffffff24; }
+.ue-closing-icon .icon { width: 21px; height: 21px; }
+.final-cta .ue-closing-benefits h3 { font-size: 1.0625rem; color: #fff; margin: 1px 0 5px; line-height: 1.3; }
+.final-cta .ue-closing-benefits p { font-size: 1rem; line-height: 1.55; margin: 0; color: #c6d6e8; }
+.ue-closing-call { display: flex; flex-wrap: wrap; align-items: center; gap: 11px 17px; width: 100%; padding-top: 2px; }
+.ue-closing-call > span { font-size: .9375rem; color: #d1e0ef; }
+.ue-closing-call .btn { min-height: 48px; font-size: 1rem; }
+
+/* Official review wordmarks in the review cards and footer. */
+.ue-brand-logo { display: block; object-fit: contain; }
+.ue-brand-logo--google { width: 105px; height: 36px; }
+.ue-brand-logo--trustpilot { width: 149px; height: 36px; }
+.ue-branded-reviews .review-card { display: flex; flex-direction: column; align-items: flex-start; padding: 28px; border-color: #dce7f5; background: linear-gradient(135deg, #fff, #f8fbff); }
+.ue-review-logo { display: flex; align-items: center; min-height: 45px; margin-bottom: 14px; }
+.ue-branded-reviews .review-card h3 { margin: 0 0 8px; font-size: 1.375rem; }
+.ue-branded-reviews .review-card p { font-size: 1rem; line-height: 1.6; margin: 0 0 19px; }
+.ue-branded-reviews .review-card .text-link { margin-top: auto; font-size: .9375rem; }
+.ue-reviews-actions { display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; margin-top: 25px; }
+.ue-reviews-actions .btn { min-height: 46px; font-size: .9375rem; }
+
+.ue-footer-trust { display: grid; grid-template-columns: 1fr 1.3fr auto; gap: 28px; align-items: start; border-top: 1px solid #ffffff20; padding-top: 27px; margin-top: 30px; }
+.ue-footer-trust h3 { color: #fff; margin: 0 0 13px; font-size: .9375rem; font-weight: 750; line-height: 1.4; }
+.ue-footer-review-logos { display: flex; flex-wrap: wrap; gap: 9px; align-items: center; }
+.ue-footer-review-logos > a { display: flex; align-items: center; justify-content: center; min-height: 48px; min-width: 124px; padding: 9px 13px; border-radius: 8px; background: #fff; border: 1px solid #fff; transition: border-color .2s, box-shadow .2s; }
+.ue-footer-review-logos > a:hover { border-color: #ff9b66; box-shadow: 0 0 0 2px #ff9b6660; }
+.ue-footer-review-logos .ue-brand-logo--google { width: 89px; height: 30px; }
+.ue-footer-review-logos .ue-brand-logo--trustpilot { width: 124px; height: 30px; }
+.ue-footer-payments ul { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; list-style: none; margin: 0; padding: 0; }
+.ue-footer-payments li { width: 72px; height: 48px; display: grid; place-items: center; background: #fff; border: 1px solid #ffffff20; border-radius: 7px; overflow: hidden; }
+.ue-footer-payments img { width: 64px; height: 40px; object-fit: contain; }
+.ue-footer-call .btn { font-size: .9375rem; min-height: 48px; padding: 11px 15px; white-space: nowrap; }
+footer .footer-bottom { padding-bottom: 65px; }
+
+@media (max-width: 1050px) {
+  .ue-footer-trust { grid-template-columns: 1fr 1fr; }
+  .ue-footer-call { grid-column: 1 / -1; display: flex; align-items: center; gap: 18px; }
+  .ue-footer-call h3 { margin: 0; }
+}
+@media (max-width: 900px) {
+  .ue-call-ribbon { align-items: flex-start; padding: 22px; }
+  .final-cta .ue-closing-copy h2 { max-width: 100%; }
+}
+@media (max-width: 650px) {
+  .ue-floating-call { display: none; }
+  footer .footer-bottom { padding-bottom: 0; }
+}
+@media (max-width: 620px) {
+  .ue-ticker-group { align-items: flex-start; justify-content: flex-start; padding: 13px 17px; gap: 10px; }
+  .ue-ticker-group li { width: 100%; }
+  .ue-usp-ticker.is-running .ue-ticker-group { padding-block: 10px; }
+  .ue-usp-ticker.is-running .ue-ticker-group li { width: auto; }
+  .ue-ticker-detail { font-size: .75rem; }
+  .ue-call-ribbon { flex-direction: column; gap: 17px; margin-top: 24px; padding: 21px; }
+  .ue-call-ribbon .btn { width: 100%; }
+  .category-card .category-call { margin-left: 0; width: 100%; }
+  .ue-closing-copy { gap: 16px; }
+  .ue-closing-benefits li { padding-block: 14px; }
+  .ue-closing-call { align-items: flex-start; flex-direction: column; }
+  .ue-closing-call .btn { width: 100%; }
+  .ue-branded-reviews .review-card { padding: 23px; }
+  .ue-reviews-actions { align-items: stretch; flex-direction: column; }
+  .ue-footer-trust { grid-template-columns: 1fr; gap: 25px; padding-top: 25px; }
+  .ue-footer-call { display: block; grid-column: auto; }
+  .ue-footer-call h3 { margin-bottom: 13px; }
+  .ue-footer-call .btn { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ue-usp-ticker .ue-ticker-track { animation: none; transform: none; will-change: auto; }
+  .ue-usp-ticker .ue-ticker-copy { display: none; }
+  .ue-floating-call,
+  .ue-footer-review-logos > a { transition: none; }
+}

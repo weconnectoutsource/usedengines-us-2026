@@ -1,0 +1,169 @@
+/* Photographic USP cards. Text remains accessible HTML above a dark overlay. */
+.trust-upgrade .trust-grid {
+  align-items: stretch;
+  grid-auto-rows: 1fr;
+}
+
+.trust.trust-upgrade .usp-card {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  min-width: 0;
+  min-height: 260px;
+  height: 100%;
+  padding: 21px 19px;
+  overflow: hidden;
+  border: 1px solid #ffffff30;
+  border-radius: 18px;
+  background: #0a1c2e;
+  color: #fff;
+  box-shadow: 0 12px 28px rgb(7 25 44 / 12%);
+  transform: none;
+  transition: box-shadow .4s ease, border-color .4s ease;
+}
+
+.trust-upgrade .usp-shipping {
+  --usp-photo: url('/assets/usp/shipping.webp');
+  --usp-accent: #a9ceff;
+}
+.trust-upgrade .usp-warranty {
+  --usp-photo: url('/assets/usp/warranty.webp');
+  --usp-accent: #ffb47f;
+}
+.trust-upgrade .usp-fitment {
+  --usp-photo: url('/assets/usp/fitment.webp');
+  --usp-accent: #ffb47f;
+}
+.trust-upgrade .usp-quality {
+  --usp-photo: url('/assets/usp/inspection.webp');
+  --usp-accent: #9eefe6;
+}
+.trust-upgrade .usp-support {
+  --usp-photo: url('/assets/usp/support.webp');
+  --usp-accent: #a9ceff;
+}
+
+.trust-upgrade .usp-card::before {
+  content: '';
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  background-image: var(--usp-photo);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: 50% 38%;
+  transform: scale(1.025);
+  transition: transform 1.1s cubic-bezier(.2,.7,.2,1);
+  pointer-events: none;
+}
+
+.trust-upgrade .usp-card::after {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  width: auto;
+  height: auto;
+  background: linear-gradient(180deg,
+    rgb(3 16 29 / 25%) 0%,
+    rgb(3 16 29 / 40%) 32%,
+    rgb(3 16 29 / 82%) 62%,
+    rgb(3 16 29 / 97%) 100%);
+  transform: none;
+  transition: none;
+  pointer-events: none;
+}
+
+.trust-upgrade .usp-card .usp-glow { display: none; }
+
+.trust.trust-upgrade .usp-card .usp-icon {
+  position: relative;
+  z-index: 2;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  border: 1px solid #ffffff48;
+  border-radius: 12px;
+  background: rgb(7 25 43 / 72%);
+  color: var(--usp-accent);
+  box-shadow: 0 4px 16px rgb(0 0 0 / 12%);
+}
+
+.trust-upgrade .usp-card .usp-copy {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  min-width: 0;
+  margin-top: auto;
+}
+
+.trust-upgrade .usp-card .usp-copy strong {
+  display: block;
+  font-size: 1.03rem;
+  font-weight: 800;
+  line-height: 1.3;
+  color: #fff;
+  text-shadow: 0 1px 9px rgb(0 0 0 / 30%);
+}
+
+.trust-upgrade .usp-card .usp-copy small {
+  display: block;
+  margin-top: 7px;
+  font-size: .875rem;
+  line-height: 1.5;
+  color: #e6eef8;
+  text-shadow: 0 1px 7px rgb(0 0 0 / 24%);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .trust.trust-upgrade .usp-card:hover {
+    transform: none;
+    border-color: #ffffff70;
+    box-shadow: 0 16px 32px rgb(7 25 44 / 20%);
+  }
+  .trust-upgrade .usp-card:hover::before { transform: scale(1.09); }
+  .trust-upgrade .usp-card:hover::after { left: 0; }
+}
+
+@media (max-width: 900px) {
+  .trust.trust-upgrade .usp-card {
+    min-height: 250px;
+    padding: 21px;
+  }
+}
+
+@media (max-width: 620px) {
+  .trust.trust-upgrade .usp-card {
+    min-height: 250px;
+    padding: 20px 17px;
+    gap: 21px;
+  }
+  .trust.trust-upgrade .usp-card:last-child {
+    min-height: 250px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 21px;
+  }
+  .trust-upgrade .usp-support::before { background-position: 50% 30%; }
+}
+
+@media (max-width: 420px) {
+  .trust-upgrade .trust-grid { grid-template-columns: minmax(0, 1fr); }
+  .trust.trust-upgrade .usp-card,
+  .trust.trust-upgrade .usp-card:last-child {
+    min-height: 250px;
+    grid-column: auto;
+    padding: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .trust.trust-upgrade .usp-card,
+  .trust-upgrade .usp-card::before { transition: none; }
+  .trust-upgrade .usp-card::before,
+  .trust-upgrade .usp-card:hover::before { transform: none; }
+}

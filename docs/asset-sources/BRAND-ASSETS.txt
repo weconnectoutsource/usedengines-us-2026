@@ -1,0 +1,37 @@
+USED ENGINES INC. — BRAND ASSETS
+28 November 2026
+
+PAYMENT LOGOS
+
+Visa, Mastercard, Discover, American Express and PayPal SVG card graphics
+are copied without visual modification from the primary Payrexx payment-logos
+repository. Each has a 120 x 80 viewBox and a self-contained card backing;
+the American Express card uses its brand blue.
+
+Repository: https://github.com/payrexx/payment-logos
+Source file URLs and hashes: brand-assets.json
+Repository artwork license: CC0 1.0 Universal
+License copy: PAYMENT-LOGOS-LICENSE.txt
+The license does not waive payment brands' trademark rights.
+
+COMPANY FAVICON
+
+Source: existing user-supplied public/assets/logo-black.png (1,930 x 815).
+The original bitmap is unmodified. A code-native SVG presents its car/wrench
+emblem on a white rounded square. PNG and ICO assets are deterministic
+renders of that SVG, so the small company text is not used at tab-icon size.
+This handoff contains the original company logo and the rendered PNG/ICO
+files. The intermediate favicon SVG was not present in the saved update
+archive and is not included.
+
+Generated public files:
+  public/assets/brand/favicon-16.png       16 x 16
+  public/assets/brand/favicon-32.png       32 x 32
+  public/assets/brand/favicon-64.png       64 x 64
+  public/assets/brand/apple-touch-icon.png 180 x 180
+  public/assets/brand/favicon.ico          16, 32 and 64px frames
+
+REVIEW LOGOS
+
+Use existing public/assets/google-logo.png and trustpilot-logo.svg.
+No changes or re-creations were made to those assets.

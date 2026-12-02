@@ -1,0 +1,166 @@
+/* A complete desktop hero, with more room for the quote and customer feedback. */
+.quote-panel .ue-platform-rating {
+  cursor: default;
+  transition: none;
+}
+
+.quote-panel .ue-platform-rating:hover {
+  border-color: #dce6f3;
+  box-shadow: none;
+}
+
+.quote-panel .privacy {
+  align-items: flex-start;
+}
+
+.quote-panel .privacy > .icon {
+  flex: 0 0 auto;
+  margin-top: 1px;
+}
+
+@media (min-width: 901px) {
+  .warehouse-hero .hero-grid {
+    min-height: calc(100svh - var(--ue-masthead-height, 136px));
+    padding-block: clamp(20px, 2.5vh, 32px);
+    align-items: stretch;
+  }
+
+  .warehouse-hero .hero-copy {
+    padding-block: 12px;
+    gap: clamp(16px, 2vh, 28px);
+    justify-content: space-between;
+  }
+
+  .warehouse-hero .quote-panel {
+    padding: 30px clamp(20px, 1.7vw, 30px);
+  }
+
+  .warehouse-hero .quote-panel h2 {
+    font-size: clamp(1.75rem, 2.35vw, 2rem);
+    margin: 8px 0 6px;
+  }
+
+  .warehouse-hero .quote-panel > p {
+    margin-bottom: 18px;
+    font-size: 1.0625rem;
+  }
+
+  .warehouse-hero .quote-form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+  }
+
+  .warehouse-hero .form-grid {
+    gap: 12px;
+  }
+
+  .warehouse-hero .form-grid input,
+  .warehouse-hero .form-grid select {
+    height: 56px;
+    min-height: 56px;
+    padding-block: 10px;
+  }
+
+  .warehouse-hero .contact-fields,
+  .warehouse-hero .submit-row {
+    margin-top: 16px;
+  }
+
+  .warehouse-hero .submit {
+    min-height: 54px;
+    padding-block: 13px;
+    font-size: 1rem;
+  }
+
+  .warehouse-hero .privacy {
+    margin-top: 11px;
+    font-size: .8125rem;
+    line-height: 1.45;
+  }
+
+  .warehouse-hero .ue-form-reviews {
+    margin-top: 20px;
+    padding-top: 14px;
+  }
+
+  .warehouse-hero .ue-platform-ratings {
+    gap: 11px;
+    margin-bottom: 11px;
+  }
+
+  .warehouse-hero .ue-platform-rating {
+    min-height: 52px;
+    padding: 10px;
+    column-gap: 12px;
+  }
+
+  .warehouse-hero .ue-platform-logo--trustpilot {
+    width: 108px;
+    height: 26.2px;
+  }
+
+  .warehouse-hero .ue-platform-logo--google {
+    width: 77px;
+    height: 26px;
+  }
+
+  .warehouse-hero .ue-platform-rating-score {
+    font-size: 1.625rem;
+  }
+
+  .warehouse-hero .ue-mini-review {
+    padding: 14px;
+  }
+
+  .warehouse-hero .ue-mini-review-head {
+    font-size: .875rem;
+    margin-bottom: 5px;
+  }
+
+  .warehouse-hero .ue-mini-review p {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .warehouse-hero .ue-mini-caption {
+    margin-top: 9px;
+  }
+}
+
+/* Keep vehicle details in one row on smaller desktop windows, too. */
+@media (min-width: 1050px) and (max-width: 1199px) {
+  .warehouse-hero .vehicle-fields {
+    grid-template-columns: minmax(148px, .95fr) minmax(124px, .85fr) repeat(2, minmax(0, 1.1fr));
+    gap: 8px;
+  }
+  .warehouse-hero .vehicle-fields input,
+  .warehouse-hero .vehicle-fields select { padding-inline: 8px; }
+  .warehouse-hero .vehicle-fields select { padding-right: 26px; background-position: right 9px center; }
+}
+
+/* Short laptop windows keep the same information with comfortable controls. */
+@media (min-width: 901px) and (max-height: 800px) {
+  .warehouse-hero .hero-grid { padding-block: 14px; }
+  .warehouse-hero .hero-copy { padding-block: 5px; gap: 14px; }
+  .warehouse-hero .quote-panel { padding: 18px 20px; }
+  .warehouse-hero .quote-panel h2 { font-size: clamp(1.5rem, 1.9vw, 1.85rem); margin: 6px 0 4px; }
+  .warehouse-hero .quote-panel > p { margin-bottom: 12px; font-size: .9375rem; }
+  .warehouse-hero .form-grid input,
+  .warehouse-hero .form-grid select { height: 44px; min-height: 44px; padding-block: 8px; }
+  .warehouse-hero .contact-fields,
+  .warehouse-hero .submit-row { margin-top: 10px; }
+  .warehouse-hero .submit { min-height: 46px; padding-block: 10px; }
+  .warehouse-hero .ue-form-reviews { margin-top: 12px; padding-top: 10px; }
+  .warehouse-hero .ue-platform-rating { min-height: 39px; padding-block: 4px; }
+  .warehouse-hero .ue-platform-ratings { margin-bottom: 8px; }
+  .warehouse-hero .ue-mini-review { padding: 9px 10px; }
+  .warehouse-hero .ue-mini-review p { font-size: .875rem; line-height: 1.4; }
+  .warehouse-hero .ue-mini-caption { margin-top: 7px; }
+}
+
+@media (max-width: 900px) {
+  .warehouse-hero .hero-grid { min-height: 0; }
+  .quote-panel .ue-platform-rating { min-height: 42px; gap: 5px 10px; }
+}

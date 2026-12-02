@@ -1,0 +1,48 @@
+{
+  "assembledOn": "2026-12-02",
+  "description": "Complete project assembled from saved source and update archives; updates already applied in the listed order. Unshared local edits on the owner's Mac are not part of this package.",
+  "sources": [
+    {
+      "assemblyOrder": 1,
+      "file": "usedengines-github-ready.zip",
+      "sizeBytes": 376732,
+      "sha256": "2f482b30f2066bcff2c46e2381cd55d59d50598c52614ab6bec48535d9b88128"
+    },
+    {
+      "assemblyOrder": 2,
+      "file": "usedengines-visual-fixes.zip",
+      "sizeBytes": 38120255,
+      "sha256": "c1f91a046a986366471dd355ec921ddfdb25ae6fca1e2adad198ed4d9ee265f2"
+    },
+    {
+      "assemblyOrder": 3,
+      "file": "usedengines-redesign-update.zip",
+      "sizeBytes": 2476514,
+      "sha256": "5ce0af4f983484b9919569cd51e832739e960c6ae0d7d46db4a434cbf893d3e6"
+    },
+    {
+      "assemblyOrder": 4,
+      "file": "usedengines-layout-update.zip",
+      "sizeBytes": 14359,
+      "sha256": "9c851661b6c3293c2a4c2579fba1bee8513d10472bd0dd6421b4c6fe47dd2f9a"
+    },
+    {
+      "assemblyOrder": 5,
+      "file": "usedengines-ratings-update.zip",
+      "sizeBytes": 18396,
+      "sha256": "6ebe030c524e826c0e2fb1a1450b3860b236bf221c90bfb5bc29db04a6ec3ff3"
+    },
+    {
+      "assemblyOrder": 6,
+      "file": "usedengines-usp-update.zip",
+      "sizeBytes": 705947,
+      "sha256": "7374465e57720d58bf5e2a944c717fe1e791577886388d44997c1c27d3119e03"
+    },
+    {
+      "assemblyOrder": 7,
+      "file": "usedengines-conversion-update.zip",
+      "sizeBytes": 50372,
+      "sha256": "7405ab77e26db4bd84cf07353456c851faa81d8cc642f8089a842aaa87324326"
+    }
+  ]
+}

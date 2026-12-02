@@ -1,0 +1,426 @@
+{
+  "version": 1,
+  "assetCount": 20,
+  "assets": [
+    {
+      "id": "engine-hero-angled",
+      "group": "hero",
+      "label": "Angled engine hero",
+      "file": "public/assets/hero/engine-hero-angled.png",
+      "url": "/assets/hero/engine-hero-angled.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "mode": "RGBA",
+      "bytes": 2368607,
+      "sha256": "258ff0c3152f87e11e49aa2016d65f0e1f8f75d8f5cec64125e778568a209a0e",
+      "transparent": true,
+      "visibleBounds": [
+        235,
+        24,
+        1318,
+        982
+      ],
+      "usage": "AI-generated illustrative reference; exact model, fitment and stock are not verified by this image"
+    },
+    {
+      "id": "transmission-hero-angled",
+      "group": "hero",
+      "label": "Angled transmission hero",
+      "file": "public/assets/hero/transmission-hero-angled.png",
+      "url": "/assets/hero/transmission-hero-angled.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "mode": "RGBA",
+      "bytes": 2176423,
+      "sha256": "50f64ae8cda41a7a9e3fd224bd4e4dcebc5b33eccdc2ba25115311216ccad9e1",
+      "transparent": true,
+      "visibleBounds": [
+        77,
+        143,
+        1454,
+        908
+      ],
+      "usage": "AI-generated illustrative reference; exact model, fitment and stock are not verified by this image"
+    },
+    {
+      "id": "used-engines",
+      "group": "categories",
+      "label": "Used engines category",
+      "file": "public/assets/categories/used-engines.png",
+      "url": "/assets/categories/used-engines.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "mode": "RGBA",
+      "bytes": 2061092,
+      "sha256": "26d4500b57fa2706ae09cf8e25e939f0d9cdb8063a9bea364baa1599e49421c8",
+      "transparent": true,
+      "visibleBounds": [
+        293,
+        145,
+        1200,
+        995
+      ],
+      "usage": "AI-generated illustrative reference; exact model, fitment and stock are not verified by this image"
+    },
+    {
+      "id": "used-transmissions",
+      "group": "categories",
+      "label": "Used transmissions category",
+      "file": "public/assets/categories/used-transmissions.png",
+      "url": "/assets/categories/used-transmissions.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "mode": "RGBA",
+      "bytes": 1887341,
+      "sha256": "b5a24c247b6917b2292cd74fce2f0aed453708e1f993c872c05f0b04947e39bd",
+      "transparent": true,
+      "visibleBounds": [
+        141,
+        181,
+        1390,
+        894
+      ],
+      "usage": "AI-generated illustrative reference; exact model, fitment and stock are not verified by this image"
+    },
+    {
+      "id": "hemi-57",
+      "group": "engines",
+      "label": "5.7L HEMI",
+      "file": "public/assets/engines/engine-hemi-57.png",
+      "url": "/assets/engines/engine-hemi-57.png",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "mode": "RGBA",
+      "bytes": 2083425,
+      "sha256": "a38856b4dd39451af2f04ab22f176a0ae810dba33d6a809c9a6410c8d7c1937a",
+      "transparent": true,
+      "visibleBounds": [
+        63,
+        87,
+        1201,
+        1192
+      ],
+      "usage": "AI-generated illustrative reference; exact model, fitment and stock are not verified by this image"
+    },
+    {
+      "id": "ford-50",
+      "group": "engines",
+      "label": "Ford 5.0L",
+      "file": "public/assets/engines/engine-ford-50.png",
+      "url": "/assets/engines/engine-ford-50.png",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "mode": "RGBA",
+      "bytes": 2064446,
+      "sha256": "d18dde7add09349599b5064d0be925709f4c10c27e34a95ade65a792290df418",
+      "transparent": true,
+      "visibleBounds": [
+        54,
+        128,
+        1203,
+        1158
+      ],
+      "usage": "AI-generated illustrative reference; exact model, fitment and stock are not verified by this image"
+    },
+    {
+      "id": "chevy-53",
+      "group": "engines",
+      "label": "Chevy 5.3L",
+      "file": "public/assets/engines/engine-chevy-53.png",
+      "url": "/assets/engines/engine-chevy-53.png",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "mode": "RGBA",
+      "bytes": 2026707,
+      "sha256": "d52f494617eed79557c33ff3526a2a5bef03589eef0d3e0cff7f65886873bde3",
+      "transparent": true,
+      "visibleBounds": [
+        55,
+        141,
+        1202,
+        1163
+      ],
+      "usage": "AI-generated illustrative reference; exact model, fitment and stock are not verified by this image"
+    },
+    {
+      "id": "ford-35-ecoboost",
+      "group": "engines",
+      "label": "Ford 3.5L EcoBoost",
+      "file": "public/assets/engines/engine-ford-35-ecoboost.png",
+      "url": "/assets/engines/engine-ford-35-ecoboost.png",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "mode": "RGBA",
+      "bytes": 2000751,
+      "sha256": "6698f72a98c96412b6fbbb016b712f2bb7cc857769fa31e13e3f9d6593773a5c",
+      "transparent": true,
+      "visibleBounds": [
+        90,
+        100,
+        1222,
+        1179
+      ],
+      "usage": "AI-generated illustrative reference; exact model, fitment and stock are not verified by this image"
+    },
+    {
+      "id": "nissan-25",
+      "group": "engines",
+      "label": "Nissan 2.5L",
+      "file": "public/assets/engines/engine-nissan-25.png",
+      "url": "/assets/engines/engine-nissan-25.png",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "mode": "RGBA",
+      "bytes": 2088501,
+      "sha256": "972b7fb3faa46ded809023a583d6de870d84f985f514ec0ff83b372fc2c8095f",
+      "transparent": true,
+      "visibleBounds": [
+        100,
+        63,
+        1172,
+        1203
+      ],
+      "usage": "AI-generated illustrative reference; exact model, fitment and stock are not verified by this image"
+    },
+    {
+      "id": "toyota-25",
+      "group": "engines",
+      "label": "Toyota 2.5L",
+      "file": "public/assets/engines/engine-toyota-25.png",
+      "url": "/assets/engines/engine-toyota-25.png",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "mode": "RGBA",
+      "bytes": 1905067,
+      "sha256": "dc0d01cb152f8e7a23531225b402d5372d767e19ed4d310d825120d7c69867c5",
+      "transparent": true,
+      "visibleBounds": [
+        100,
+        139,
+        1165,
+        1158
+      ],
+      "usage": "AI-generated illustrative reference; exact model, fitment and stock are not verified by this image"
+    },
+    {
+      "id": "honda-24",
+      "group": "engines",
+      "label": "Honda 2.4L",
+      "file": "public/assets/engines/engine-honda-24.png",
+      "url": "/assets/engines/engine-honda-24.png",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "mode": "RGBA",
+      "bytes": 1881993,
+      "sha256": "ae7fecbf8e01d781dd696f583f26497b143860ad32f73d05c22d58a91fc12228",
+      "transparent": true,
+      "visibleBounds": [
+        116,
+        121,
+        1180,
+        1182
+      ],
+      "usage": "AI-generated illustrative reference; exact model, fitment and stock are not verified by this image"
+    },
+    {
+      "id": "chevy-62",
+      "group": "engines",
+      "label": "Chevy 6.2L",
+      "file": "public/assets/engines/engine-chevy-62.png",
+      "url": "/assets/engines/engine-chevy-62.png",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "mode": "RGBA",
+      "bytes": 1927666,
+      "sha256": "ae4a1cda90d066f91985522e141d25456d2f83dbd00ec0ff5a6925e0126f94df",
+      "transparent": true,
+      "visibleBounds": [
+        88,
+        184,
+        1193,
+        1151
+      ],
+      "usage": "AI-generated illustrative reference; exact model, fitment and stock are not verified by this image"
+    },
+    {
+      "id": "ford",
+      "group": "transmissions",
+      "label": "Ford",
+      "file": "public/assets/transmissions/trans-ford.png",
+      "url": "/assets/transmissions/trans-ford.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "mode": "RGBA",
+      "bytes": 2078602,
+      "sha256": "1e3e61f0801f418581416ca551badb2a68b20dccfa1626f91f123ae2333eec4f",
+      "transparent": true,
+      "visibleBounds": [
+        111,
+        138,
+        1439,
+        911
+      ],
+      "usage": "AI-generated illustrative reference; exact model, fitment and stock are not verified by this image"
+    },
+    {
+      "id": "chevy",
+      "group": "transmissions",
+      "label": "Chevy",
+      "file": "public/assets/transmissions/trans-chevy.png",
+      "url": "/assets/transmissions/trans-chevy.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "mode": "RGBA",
+      "bytes": 2133904,
+      "sha256": "d0994045f23b8adfc14ab2ef027674b22a4b3ae7558315797839d2e5bef261bb",
+      "transparent": true,
+      "visibleBounds": [
+        90,
+        101,
+        1447,
+        919
+      ],
+      "usage": "AI-generated illustrative reference; exact model, fitment and stock are not verified by this image"
+    },
+    {
+      "id": "altima-cvt",
+      "group": "transmissions",
+      "label": "Nissan Altima CVT",
+      "file": "public/assets/transmissions/trans-altima-cvt.png",
+      "url": "/assets/transmissions/trans-altima-cvt.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "mode": "RGBA",
+      "bytes": 2405416,
+      "sha256": "88cec0d22b44242253dd860236374702442b2aa5828c2134b642a9cab43aafef",
+      "transparent": true,
+      "visibleBounds": [
+        174,
+        68,
+        1349,
+        986
+      ],
+      "usage": "AI-generated illustrative reference; exact model, fitment and stock are not verified by this image"
+    },
+    {
+      "id": "dodge",
+      "group": "transmissions",
+      "label": "Dodge",
+      "file": "public/assets/transmissions/trans-dodge.png",
+      "url": "/assets/transmissions/trans-dodge.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "mode": "RGBA",
+      "bytes": 2267072,
+      "sha256": "bb114fac5bbf959a3fc55adafffc82c2c66453aa8c5352cbe097d3e0b11c3472",
+      "transparent": true,
+      "visibleBounds": [
+        60,
+        121,
+        1464,
+        934
+      ],
+      "usage": "AI-generated illustrative reference; exact model, fitment and stock are not verified by this image"
+    },
+    {
+      "id": "toyota",
+      "group": "transmissions",
+      "label": "Toyota Automatic",
+      "file": "public/assets/transmissions/trans-toyota.png",
+      "url": "/assets/transmissions/trans-toyota.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "mode": "RGBA",
+      "bytes": 2041309,
+      "sha256": "26879dc24a47dc42c5a09d007ed3f591ada7c4a28d36cc5cfe489df8913796e1",
+      "transparent": true,
+      "visibleBounds": [
+        220,
+        131,
+        1279,
+        942
+      ],
+      "usage": "AI-generated illustrative reference; exact model, fitment and stock are not verified by this image"
+    },
+    {
+      "id": "honda",
+      "group": "transmissions",
+      "label": "Honda",
+      "file": "public/assets/transmissions/trans-honda.png",
+      "url": "/assets/transmissions/trans-honda.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "PNG",
+      "mode": "RGBA",
+      "bytes": 2248922,
+      "sha256": "95897141c99e702552910eca2271e38d2e4f8af8f25f39b1c7ddbce8b19b5eec",
+      "transparent": true,
+      "visibleBounds": [
+        200,
+        80,
+        1336,
+        954
+      ],
+      "usage": "AI-generated illustrative reference; exact model, fitment and stock are not verified by this image"
+    },
+    {
+      "id": "black",
+      "group": "logos",
+      "label": "Black header logo",
+      "file": "public/assets/logo-black.png",
+      "url": "/assets/logo-black.png",
+      "width": 1930,
+      "height": 815,
+      "format": "PNG",
+      "mode": "RGBA",
+      "bytes": 280606,
+      "sha256": "b74af2ae1476ee9b0a3686eda76e80e12a842f5e6d35254eb80c9cde8539013d",
+      "transparent": true,
+      "visibleBounds": [
+        348,
+        36,
+        1588,
+        773
+      ],
+      "usage": "Brand logo edited from supplied source"
+    },
+    {
+      "id": "white",
+      "group": "logos",
+      "label": "White footer logo",
+      "file": "public/assets/logo-white.png",
+      "url": "/assets/logo-white.png",
+      "width": 1930,
+      "height": 815,
+      "format": "PNG",
+      "mode": "RGBA",
+      "bytes": 549747,
+      "sha256": "a8f89354fb5eb1e91a98acb9380199c6bdc16d6bc19b313f1fa7a474e0ed4412",
+      "transparent": true,
+      "visibleBounds": [
+        320,
+        37,
+        1611,
+        755
+      ],
+      "usage": "Brand logo edited from supplied source"
+    }
+  ]
+}
