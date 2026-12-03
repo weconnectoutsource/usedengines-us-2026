@@ -69,6 +69,7 @@
 .ue-review-tile-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
 .ue-review-stars{display:inline-flex;gap:2px;align-items:center}
 .ue-review-stars i{background:#087953;color:#fff;border-radius:2px;font-size:13px;display:grid;place-items:center;width:18px;height:18px;line-height:1;font-style:normal}
+.ue-review-stars i.is-empty{background:#e6edf5;color:#9aabbe}
 .ue-review-topic{font-size:10px;font-weight:750;color:var(--blue);background:#eef4ff;padding:4px 7px;border-radius:4px}
 .ue-review-tile p{font-size:15px;line-height:1.6;margin:0;flex:1}
 .ue-review-person{display:flex;gap:10px;align-items:center;padding-top:14px;border-top:1px solid var(--line)}

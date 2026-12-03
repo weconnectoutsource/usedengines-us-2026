@@ -197,7 +197,7 @@
 .review-stars { color: #f4a90b; letter-spacing: 2px; line-height: 1.25; font-size: 1rem; margin: 0 0 10px; }
 .review-stars .empty-stars { color: #8795a8; }
 .review-rating-number { margin-left: 9px; font-size: .75rem; font-weight: 750; letter-spacing: 0; color: #566b85; vertical-align: middle; }
-.google-review-card .review-excerpt { margin: 0 0 17px; font-size: .95rem; line-height: 1.65; color: #344862; flex: 1; }
+.google-review-card .review-excerpt { margin: 0 0 17px; font-size: .95rem; line-height: 1.65; color: #344862; flex: 1; display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden; }
 .review-original { font-size: .78rem; color: #285caa; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 .review-source-note { font-size: .75rem; line-height: 1.6; color: #64748a; margin: 8px 0 0; }
 .review-source-note a { text-decoration: underline; text-underline-offset: 3px; }
