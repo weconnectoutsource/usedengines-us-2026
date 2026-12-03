@@ -88,7 +88,9 @@
 .ue-footer-review-logos .ue-brand-logo--trustpilot { width: 124px; height: 30px; }
 .ue-footer-payments ul { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; list-style: none; margin: 0; padding: 0; }
 .ue-footer-payments li { width: 72px; height: 48px; display: grid; place-items: center; background: #fff; border: 1px solid #ffffff20; border-radius: 7px; overflow: hidden; }
+.ue-footer-payments li.is-wide { width: 132px; }
 .ue-footer-payments img { width: 64px; height: 40px; object-fit: contain; }
+.ue-footer-payments li.is-wide img { width: 124px; }
 .ue-footer-call .btn { font-size: .9375rem; min-height: 48px; padding: 11px 15px; white-space: nowrap; }
 footer .footer-bottom { padding-bottom: 65px; }
 
