@@ -83,14 +83,14 @@ const card = review => `<article class="google-review-card">
   <a class="review-original" href="${GOOGLE_PROFILE}" target="_blank" rel="noopener noreferrer">View on Google</a>
 </article>`;
 
-export function renderGoogleReviews(){
+export function renderGoogleReviews({allHref = '/reviews'} = {}){
   const reviews = currentGoogleReviews().slice(0, 12);
   const cards = reviews.map(card).join('');
   const seconds = Math.max(70, reviews.length * 8);
   return `<section class="google-reviews-section" aria-labelledby="google-reviews-title">
-  <div class="wrap google-reviews-heading"><div><div class="google-brand">${googleMark}<span>GOOGLE CUSTOMER REVIEWS</span></div><h2 id="google-reviews-title">Real stories. More confidence.</h2><p>Latest reviews from our Google review feed.</p></div><div class="review-controls"><a href="/reviews">Read all Google reviews</a><button type="button" data-reviews-toggle aria-pressed="false" aria-controls="google-review-carousel">Pause reviews</button></div></div>
+  <div class="wrap google-reviews-heading"><div><div class="google-brand">${googleMark}<span>GOOGLE CUSTOMER REVIEWS</span></div><h2 id="google-reviews-title">Real stories. More confidence.</h2><p>Latest reviews from our Google review feed.</p></div><div class="review-controls"><a href="${allHref}">Read all Google reviews</a><button type="button" data-reviews-toggle aria-pressed="false" aria-controls="google-review-carousel">Pause reviews</button></div></div>
   <div class="reviews-marquee" id="google-review-carousel" data-review-carousel tabindex="0" style="--reviews-duration:${seconds}s" aria-label="Latest Google reviews. Pause to read, or scroll through the cards."><div class="reviews-track"><div class="reviews-group">${cards}</div><div class="reviews-group" aria-hidden="true" inert>${cards}</div></div></div>
-  <div class="wrap"><p class="review-source-note">Showing the latest reviews from the Used Engines Google review feed. <a href="/reviews">Read every review</a>.</p></div>
+  <div class="wrap"><p class="review-source-note">Showing the latest reviews from the Used Engines Google review feed. <a href="${allHref}">Read every review</a>.</p></div>
   </section>`;
 }
 
@@ -101,5 +101,5 @@ export function renderAllGoogleReviews(){
     const marks = Array.from({length: 5}, (_, index) => `<i aria-hidden="true"${index < score ? '' : ' class="is-empty"'}>&#9733;</i>`).join('');
     return `<article class="ue-review-tile"><div class="ue-review-tile-top"><span class="ue-review-stars" role="img" aria-label="${score} out of 5 stars">${marks}</span><span class="ue-review-topic">Google</span></div><p>${escape(review.text)}</p><div class="ue-review-person"><span class="ue-review-avatar" aria-hidden="true">${escape(initials(review.author))}</span><div><strong>${escape(review.author)}</strong><small>${escape([review.date, 'Google'].filter(Boolean).join(' · '))}</small></div></div></article>`;
   }).join('');
-  return `<section class="section"><div class="wrap"><div class="section-head"><div><p class="eyebrow">GOOGLE REVIEWS</p><h2>What customers are saying.</h2></div><p>${reviews.length} Google reviews loaded from our review feed, newest first.</p></div><div class="ue-review-tiles">${tiles}</div><div class="ue-review-disclosure"><a class="text-link" href="${GOOGLE_PROFILE}" target="_blank" rel="noopener noreferrer">Read these reviews on Google</a><small>Reviews are shown as returned by the Google review feed.</small></div></div></section>`;
+  return `<section class="section" id="all-google-reviews"><div class="wrap"><div class="section-head"><div><p class="eyebrow">GOOGLE REVIEWS</p><h2>What customers are saying.</h2></div><p>${reviews.length} Google reviews loaded from our review feed, newest first.</p></div><div class="ue-review-tiles">${tiles}</div><div class="ue-review-disclosure"><a class="text-link" href="${GOOGLE_PROFILE}" target="_blank" rel="noopener noreferrer">Read these reviews on Google</a><small>Reviews are shown as returned by the Google review feed.</small></div></div></section>`;
 }
