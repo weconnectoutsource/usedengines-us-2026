@@ -3,7 +3,8 @@ const aliases = new Map([
   ['/about', '/aboutus'],
   ['/about-us', '/aboutus'],
   ['/contact-us', '/contact'],
-  ['/privacy-policy', '/policies.php'],
+  ['/privacy-policy', '/policies'],
+  ['/policies.php', '/policies'],
   ['/warranty-policy', '/warranty'],
   ['/index.php', '/'],
   ['/used-ford-transmissions-for-sale', '/used-ford-transmissions'],
@@ -14,7 +15,7 @@ const aliases = new Map([
 ]);
 const policyPaths = new Set([
   '/warranty', '/shipping-policy', '/returns-and-refunds',
-  '/policies.php', '/terms-conditions'
+  '/policies', '/terms-conditions'
 ]);
 const stateClasses = new Set(['is-current-page', 'is-current-section', 'nav-current-section']);
 const openingTag = /<(?:a|summary|details)\b(?:[^>"']|"[^"]*"|'[^']*')*>/gi;
