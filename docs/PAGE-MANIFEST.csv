@@ -73,5 +73,5 @@
 "/shipping-policy","Shipping Policy","Read the shipping policy information for Used Engines Inc.","200","false","dist/shipping-policy/index.html"
 "/policies.php","Privacy Policy","Read the privacy policy information for Used Engines Inc.","200","false","dist/policies.php"
 "/terms-conditions","Terms and Conditions","Read the terms and conditions information for Used Engines Inc.","200","false","dist/terms-conditions/index.html"
-"/thankyou.php","Thank You","Your quote request confirmation.","200","true","dist/thankyou.php"
+"/thankyou","Thank You","Your quote request confirmation.","200","true","dist/thankyou/index.html"
 "/404","Page Not Found","Find the right page or request assistance.","404","true","dist/404/index.html"

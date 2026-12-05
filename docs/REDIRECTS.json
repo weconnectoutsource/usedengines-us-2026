@@ -1,6 +1,7 @@
 {
-  "/thank-you": "/thankyou.php",
-  "/thank-you/": "/thankyou.php",
+  "/thank-you": "/thankyou",
+  "/thank-you/": "/thankyou",
+  "/thankyou.php": "/thankyou",
   "/about-us": "/aboutus",
   "/contact-us": "/contact",
   "/privacy-policy": "/policies.php",
