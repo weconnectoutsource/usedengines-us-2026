@@ -11,7 +11,9 @@ function database() {
       password: process.env.DB_PASSWORD || '',
       database: process.env.DB_NAME,
       waitForConnections: true,
-      connectionLimit: 5
+      connectionLimit: 5,
+      // MySQL 8 caching_sha2_password on localhost needs this; the connection is not TLS.
+      allowPublicKeyRetrieval: true
     });
   }
   return pool;
