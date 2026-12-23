@@ -213,12 +213,6 @@
 .ue-floating-call { right: 156px; }
 
 /* Footer: one even row of compliance badges, then equal-sized review/payment tiles. */
-footer .footer-badges { align-items: center !important; gap: 20px 32px !important; padding: 24px 0 !important; border-top: 1px solid #ffffff20; }
-footer .footer-badges .trustpilot-widget { flex: 0 0 210px; width: 210px; min-height: 96px; }
-footer .footer-badges .trustpilot-widget iframe { display: block; }
-footer .footer-badges > a { display: inline-flex; align-items: center; }
-footer .footer-badges .AuthorizeNetSeal { display: inline-flex; align-items: center; }
-footer .footer-badges .AuthorizeNetSeal img { width: 72px; height: auto; }
 .ue-footer-trust { align-items: start; }
 .ue-footer-review-logos > a { box-sizing: border-box; width: 148px; height: 48px; min-height: 48px; min-width: 0; padding: 0 14px; }
 .ue-footer-payments ul { gap: 8px; }
@@ -226,7 +220,6 @@ footer .footer-badges .AuthorizeNetSeal img { width: 72px; height: auto; }
   .ue-footer-call { display: flex; flex-direction: column; align-items: flex-end; }
   .ue-footer-call .btn { height: 48px; }
 }
-footer .footer-badges { margin-top: 24px; }
 @media (min-width: 651px) {
   /* Leave room for the Tawk.to chat bubble in the bottom-right corner. */
   footer .footer-bottom { padding-right: 150px; padding-bottom: 28px; }
@@ -240,3 +233,38 @@ footer .footer-badges { margin-top: 24px; }
 .ue-popular-searches-links a:hover { border-color: #ff702e; color: #c2470f; }
 .ue-popular-searches-links a:focus-visible { outline: 3px solid #2860db; outline-offset: 2px; }
 @media (max-width: 620px) { .ue-popular-searches { align-items: flex-start; flex-direction: column; } }
+
+/* Footer trust band: three aligned columns (reviews · payments & security · help). */
+.ue-footer-trust { column-gap: 48px; row-gap: 32px; align-items: start; margin-top: 32px; padding: 32px 0 8px; }
+@media (min-width: 901px) { .ue-footer-trust { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr) auto; } }
+@media (min-width: 621px) and (max-width: 900px) { .ue-footer-trust { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+@media (max-width: 620px) { .ue-footer-trust { grid-template-columns: minmax(0, 1fr); row-gap: 28px; } .ue-footer-review-logos > a { width: calc(50% - 5px); } }
+.ue-footer-col h3 { margin: 0 0 14px; }
+.ue-footer-sub { display: flex; align-items: center; gap: 16px; min-height: 96px; margin-top: 16px; }
+.ue-footer-sub .trustpilot-widget { flex: 0 0 210px; width: 210px; min-height: 96px; }
+.ue-footer-sub .trustpilot-widget iframe { display: block; }
+.ue-footer-secure > span { color: #a9bccf; font-size: .8125rem; font-weight: 650; letter-spacing: .02em; }
+.ue-footer-secure .AuthorizeNetSeal { display: inline-flex; align-items: center; line-height: 0; }
+.ue-footer-secure .AuthorizeNetSeal img { width: 72px; height: auto; }
+.ue-footer-secure > a { display: inline-flex; align-items: center; line-height: 0; }
+.ue-footer-hours { margin: 14px 0 0; color: #a9bccf; font-size: .8125rem; line-height: 1.6; }
+@media (min-width: 901px) {
+  .ue-footer-call { text-align: right; }
+}
+@media (max-width: 900px) {
+  .ue-footer-call { flex-wrap: wrap; }
+  .ue-footer-hours { margin: 0; flex-basis: 100%; }
+}
+@media (max-width: 620px) {
+  .ue-footer-sub { flex-wrap: wrap; min-height: 0; }
+}
+
+/* Orange actions: white text (not navy) on the brand orange; hover deepens instead of lightening. */
+.primary, .primary:visited { color: #fff; }
+.primary:hover { background: #f05a1a; color: #fff; }
+.category-transmission .category-cta { color: #fff; background: var(--orange); }
+.category-transmission .category-cta:hover { background: #f05a1a; color: #fff; }
+.ue-floating-call, .ue-floating-call:visited { color: #fff; }
+.ue-floating-call:hover { background: #f05a1a; color: #fff; }
+.ue-footer-secure > a, .ue-footer-secure .AuthorizeNetSeal { flex: 0 0 auto; }
+.ue-footer-secure > a img { width: 120px; max-width: none; height: 24px; }
