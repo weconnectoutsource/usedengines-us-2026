@@ -259,12 +259,18 @@
   .ue-footer-sub { flex-wrap: wrap; min-height: 0; }
 }
 
-/* Orange actions: white text (not navy) on the brand orange; hover deepens instead of lightening. */
-.primary, .primary:visited { color: #fff; }
-.primary:hover { background: #f05a1a; color: #fff; }
-.category-transmission .category-cta { color: #fff; background: var(--orange); }
-.category-transmission .category-cta:hover { background: #f05a1a; color: #fff; }
-.ue-floating-call, .ue-floating-call:visited { color: #fff; }
-.ue-floating-call:hover { background: #f05a1a; color: #fff; }
+/* Orange actions: white text on a deeper orange (#d9531a, ~4.5:1 with white); hover deepens further. */
+.primary, .primary:visited { background: #d9531a; color: #fff; box-shadow: 0 5px 15px #d9531a33; }
+.primary:hover { background: #bf4613; color: #fff; }
+.category-transmission .category-cta { color: #fff; background: #d9531a; }
+.category-transmission .category-cta:hover { background: #bf4613; color: #fff; }
+.ue-floating-call, .ue-floating-call:visited { background: #d9531a; color: #fff; }
+.ue-floating-call:hover { background: #bf4613; color: #fff; }
 .ue-footer-secure > a, .ue-footer-secure .AuthorizeNetSeal { flex: 0 0 auto; }
 .ue-footer-secure > a img { width: 120px; max-width: none; height: 24px; }
+
+/* Section subtitles: let them sit on one line beside the heading instead of a 360px column. */
+@media (min-width: 901px) {
+  .section-head > div { flex: 1 1 auto; min-width: 0; }
+  .section-head > p { flex: 0 1 auto; max-width: 560px; text-wrap: balance; }
+}
