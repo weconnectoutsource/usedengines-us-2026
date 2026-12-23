@@ -31,6 +31,10 @@ Copy `.env.example` to `.env` for local configuration, then use `npm run start:e
 | `CRM_ENDPOINT`, `CRM_TOKEN` | Configuration placeholders for the inactive CRM webhook adapter. |
 | `EMAIL_WEBHOOK`, `EMAIL_TOKEN`, `EMAIL_TO` | Configuration placeholders for the inactive email webhook adapter. |
 | `GTM_ID` | Tag Manager container; loading also requires live mode and visitor analytics consent. |
+| `SANITY_PROJECT_ID`, `SANITY_DATASET` | Sanity blog source. Unset means only `src/blog-posts.json` is served. See section 9. |
+| `SANITY_READ_TOKEN` | Optional Viewer token, needed only if the dataset is private. |
+| `SANITY_SYNC_SECONDS` | How often published posts are re-fetched (default 60, minimum 15). |
+| `SANITY_WEBHOOK_SECRET` | Secret for `POST /api/sanity-webhook`; the endpoint returns 404 when unset. |
 
 The package contains example settings only. Production secrets belong in the hosting environment.
 
@@ -109,3 +113,19 @@ The ZIP contains the combined source, local assets, regenerated `dist/`, sample 
 See `docs/SOURCE-PACKAGES.json` for the recovered archive provenance, `docs/PAGE-MANIFEST.csv` for the page list, and `docs/asset-sources/` for asset/source records.
 
 This handoff was assembled from the saved archives; it does not include unshared edits on a local Mac. Compare those edits before replacing an existing development checkout.
+
+## 9. Blog posts from Sanity
+
+New blog posts are written and published in Sanity Studio (`studio/`). The site keeps serving the 172 posts in `src/blog-posts.json`. Sanity posts are listed ahead of them, newest first. A Sanity post with the same slug as a JSON post replaces it.
+
+- **Fetching.** `src/sanity-posts.mjs` reads published posts from the GROQ HTTP API with plain `fetch` (no SDK). It converts the Portable Text body to escaped HTML and maps each post into the `blog-posts.json` shape.
+- **When posts update.** `server.mjs` loads posts once at startup, then every `SANITY_SYNC_SECONDS`. A Sanity webhook to `/api/sanity-webhook` (HMAC-verified with `SANITY_WEBHOOK_SECRET`) triggers an immediate refresh.
+- **If Sanity fails.** The site keeps the last good set and never waits on Sanity during a request.
+- **What changes with posts.** `/blog`, the home page's latest-articles cards, `/blog/<slug>` routes and `sitemap.xml` all follow the current set. Posts with a future publish date stay hidden until that date.
+- **Static build.** `npm run build` also pulls Sanity posts into `dist/` when `SANITY_PROJECT_ID` is set in the environment.
+- **Images.** Images are served from `cdn.sanity.io`, which is allowed in the CSP `img-src`.
+
+**Studio:** run `cd studio && npm install && npm run dev` (Node 22.21+), using `studio/.env` (see `studio/.env.example`). `npm run deploy` publishes it to `https://usedengines.sanity.studio`.
+
+**Webhook setup:** in sanity.io/manage, go to API → Webhooks. Set the URL to `https://usedengines.us/api/sanity-webhook`, the dataset to `production`, and the trigger to create, update and delete. Use the filter `_type == "post"`, a POST method and a secret equal to `SANITY_WEBHOOK_SECRET`.
+
