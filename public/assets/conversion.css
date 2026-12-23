@@ -5,7 +5,7 @@
 .ue-ticker-group { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 30px; list-style: none; margin: 0; padding: 12px 24px; width: 100%; }
 .ue-ticker-group li { display: inline-flex; align-items: center; gap: 10px; min-width: 0; font-size: .875rem; line-height: 1.5; }
 .ue-ticker-group li > span { display: inline-flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
-.ue-ticker-group strong { font-weight: 750; color: #fff; }
+.ue-ticker-group strong { font-weight: 600; color: #fff; }
 .ue-ticker-detail { color: #c0d0e2; font-size: .8125rem; }
 .ue-ticker-group .icon { width: 18px; height: 18px; color: #ff995f; }
 .ue-ticker-copy { display: none; }
@@ -31,12 +31,12 @@
 /* Reusable, contextual call points between sections. */
 .ue-call-ribbon { display: flex; align-items: center; justify-content: space-between; gap: 22px; margin: 32px auto 0; padding: 25px 28px; border: 1px solid #d8e5f5; border-radius: 16px; background: linear-gradient(110deg, #f0f5ff, #f8fbff); }
 .ue-call-ribbon > div { min-width: 0; }
-.ue-call-ribbon .ue-call-ribbon-title { margin: 0 0 4px; color: #0b1f36; font-size: 1.2rem; font-weight: 800; line-height: 1.3; letter-spacing: -.025em; }
+.ue-call-ribbon .ue-call-ribbon-title { margin: 0 0 4px; color: #0b1f36; font-size: 1.2rem; font-weight: 650; line-height: 1.3; letter-spacing: -.025em; }
 .ue-call-ribbon p { margin: 0; font-size: 1rem; color: #4b627b; line-height: 1.5; }
 .ue-call-ribbon .btn { flex-shrink: 0; min-height: 46px; font-size: .9375rem; }
 .ue-call-ribbon--compact { padding: 20px 22px; margin-top: 24px; }
 .product-card .product-call,
-.category-card .category-call { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 44px; padding: 10px 15px; margin-top: 9px; color: #173f7c; background: #ffffffc4; border: 1px solid #b8cde9; border-radius: 8px; font-size: .875rem; font-weight: 750; line-height: 1.4; text-align: center; }
+.category-card .category-call { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 44px; padding: 10px 15px; margin-top: 9px; color: #173f7c; background: #ffffffc4; border: 1px solid #b8cde9; border-radius: 8px; font-size: .875rem; font-weight: 600; line-height: 1.4; text-align: center; }
 .product-card .product-call { width: 100%; }
 .category-card .category-call { margin-left: 8px; }
 .product-card .product-call .icon,
@@ -47,7 +47,7 @@
 .ue-floating-call > .icon { width: 23px; height: 23px; }
 .ue-floating-call span { display: flex; flex-direction: column; }
 .ue-floating-call small { font-size: .75rem; font-weight: 650; line-height: 1.3; }
-.ue-floating-call strong { font-size: 1rem; font-weight: 850; line-height: 1.4; }
+.ue-floating-call strong { font-size: 1rem; font-weight: 700; line-height: 1.4; }
 .ue-floating-call:hover { background: #ff884a; box-shadow: 0 11px 34px #07172750; }
 .ue-floating-call:focus-visible { outline: 3px solid #2860db; outline-offset: 3px; }
 
@@ -80,7 +80,7 @@
 .ue-reviews-actions .btn { min-height: 46px; font-size: .9375rem; }
 
 .ue-footer-trust { display: grid; grid-template-columns: 1fr 1.3fr auto; gap: 28px; align-items: start; border-top: 1px solid #ffffff20; padding-top: 27px; margin-top: 30px; }
-.ue-footer-trust h3 { color: #fff; margin: 0 0 13px; font-size: .9375rem; font-weight: 750; line-height: 1.4; }
+.ue-footer-trust h3 { color: #fff; margin: 0 0 13px; font-size: .9375rem; font-weight: 600; line-height: 1.4; }
 .ue-footer-review-logos { display: flex; flex-wrap: wrap; gap: 9px; align-items: center; }
 .ue-footer-review-logos > a { display: flex; align-items: center; justify-content: center; min-height: 48px; min-width: 124px; padding: 9px 13px; border-radius: 8px; background: #fff; border: 1px solid #fff; transition: border-color .2s, box-shadow .2s; }
 .ue-footer-review-logos > a:hover { border-color: #ff9b66; box-shadow: 0 0 0 2px #ff9b6660; }

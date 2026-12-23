@@ -56,7 +56,7 @@
   align-items: baseline;
   white-space: nowrap;
   font-size: 1.375rem;
-  font-weight: 900;
+  font-weight: 700;
   line-height: 1.1;
   letter-spacing: -.03em;
 }
@@ -90,7 +90,7 @@
 
 .ue-review-footer > a {
   flex-shrink: 0;
-  font-weight: 750;
+  font-weight: 600;
   color: #123f9c;
   text-decoration: underline;
   text-underline-offset: 3px;
