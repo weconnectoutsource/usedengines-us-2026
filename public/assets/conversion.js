@@ -39,7 +39,7 @@ if ('ResizeObserver' in window) {
   window.addEventListener('resize', measureMasthead, { passive: true });
 }
 
-// Keep the floating call action clear of forms; their adjacent call CTAs remain available.
+// Keep the floating call action clear of forms and the footer; their own call CTAs remain available.
 const floatingCall = document.querySelector('.ue-floating-call');
 if (floatingCall && 'IntersectionObserver' in window) {
   const visibleForms = new Set();
@@ -50,5 +50,5 @@ if (floatingCall && 'IntersectionObserver' in window) {
     }
     floatingCall.hidden = visibleForms.size > 0;
   }, { threshold: 0 });
-  for (const panel of document.querySelectorAll('.quote-panel')) formObserver.observe(panel);
+  for (const panel of document.querySelectorAll('.quote-panel, footer')) formObserver.observe(panel);
 }

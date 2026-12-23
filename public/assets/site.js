@@ -15,7 +15,7 @@ window.dataLayer=window.dataLayer||[];function event(name,extra={}){window.dataL
  const isSeen=()=>shown||read(SESSION_KEY,false)===true;
  const isPreview=document.body.dataset.preview==='true';
  const isSubmitting=()=>!!document.querySelector('.quote-form .submit:disabled');
- const editing=()=>!!document.activeElement?.closest('.quote-form input,.quote-form select,.quote-form textarea');
+ const editing=()=>!!document.activeElement?.closest('.quote-form input,.quote-form select,.quote-form textarea,.quote-form .ue-select-trigger,.ue-select-pop');
  function show(reasonArg,force=false){
   if(dialog.open||document.hidden||(!force&&(isSeen()||isSubmitting())))return false;
   if(reasonArg==='inactivity'&&editing()&&!force){restart();return false;}

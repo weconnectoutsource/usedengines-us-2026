@@ -1,0 +1,73 @@
+/* Design tokens. Loaded before every other stylesheet.
+   Self-hosted Inter so type renders the same on every OS (it was previously only
+   used where Inter happened to be installed; everyone else got Segoe UI / SF / Roboto). */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: swap;
+  src: url('/assets/fonts/inter-latin-var.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  /* Spacing: 4px base scale */
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-pill: 999px;
+
+  /* Type */
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --text-xs: .75rem;
+  --text-sm: .875rem;
+  --text-md: .9375rem;
+  --text-base: 1rem;
+
+  /* Colour roles (brand values live in site.css :root) */
+  --color-ink: #0b1726;
+  --color-ink-muted: #4d6277;
+  --color-line: #e3eaf2;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f5f8fc;
+  --color-link-active: #123f9c;
+  --color-action: #d9531a;
+  --color-action-hover: #bf4613;
+  --color-focus: #2860db;
+  --color-danger: #b42318;
+
+  /* Elevation */
+  --shadow-sm: 0 1px 2px #0b172612;
+  --shadow-md: 0 8px 24px #0b17261a;
+  --shadow-lg: 0 18px 48px #0b17262e, 0 2px 6px #0b172614;
+
+  /* Header */
+  --header-height: 80px;
+  --header-height-mobile: 68px;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

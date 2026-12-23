@@ -1,5 +1,6 @@
 import { SITE } from './data.mjs';
 import { GOOGLE_PROFILE } from './google-reviews.mjs';
+import { trustpilotWidget, dmcaBadge, authorizeSeal } from './site-tags.mjs';
 
 const escape = (value = '') => String(value).replace(/[&<>"']/g, character => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[character]));
 const paths = {
@@ -69,8 +70,8 @@ export function renderReviewCards() {
 export function renderFooterTrust() {
   const payments = [['visa', 'Visa'], ['mastercard', 'Mastercard'], ['discover', 'Discover'], ['amex', 'American Express'], ['paypal', 'PayPal'], ['paytomorrow', 'PayTomorrow']];
   return `<div class="wrap ue-footer-trust">
-    <div class="ue-footer-review-group"><h3>Customer feedback</h3><div class="ue-footer-review-logos"><a href="${escape(GOOGLE_PROFILE)}" target="_blank" rel="noopener noreferrer" aria-label="Read Used Engines Inc. reviews on Google">${googleLogo}</a><a href="${escape(SITE.trustpilot)}" target="_blank" rel="noopener noreferrer" aria-label="Read Used Engines Inc. reviews on Trustpilot">${trustpilotLogo}</a></div></div>
-    <div class="ue-footer-payments"><h3>Payment options</h3><ul aria-label="Payment brands">${payments.map(([file, name]) => `<li${file === 'paytomorrow' ? ' class="is-wide"' : ''}><img src="/assets/brand/${file}.svg" alt="${name}" width="${file === 'paytomorrow' ? 132 : 72}" height="46" loading="lazy" decoding="async"></li>`).join('')}</ul></div>
-    <div class="ue-footer-call"><h3>Need a hand with your order?</h3>${call(SITE.phone, 'btn primary')}</div>
+    <div class="ue-footer-col ue-footer-review-group"><h3>Customer feedback</h3><div class="ue-footer-review-logos"><a href="${escape(GOOGLE_PROFILE)}" target="_blank" rel="noopener noreferrer" aria-label="Read Used Engines Inc. reviews on Google">${googleLogo}</a><a href="${escape(SITE.trustpilot)}" target="_blank" rel="noopener noreferrer" aria-label="Read Used Engines Inc. reviews on Trustpilot">${trustpilotLogo}</a></div><div class="ue-footer-sub">${trustpilotWidget}</div></div>
+    <div class="ue-footer-col ue-footer-payments"><h3>Payment options</h3><ul aria-label="Payment brands">${payments.map(([file, name]) => `<li${file === 'paytomorrow' ? ' class="is-wide"' : ''}><img src="/assets/brand/${file}.svg" alt="${name}" width="${file === 'paytomorrow' ? 132 : 72}" height="46" loading="lazy" decoding="async"></li>`).join('')}</ul><div class="ue-footer-sub ue-footer-secure"><span>Secure &amp; verified</span>${authorizeSeal}${dmcaBadge}</div></div>
+    <div class="ue-footer-col ue-footer-call"><h3>Need a hand with your order?</h3>${call(SITE.phone, 'btn primary')}<p class="ue-footer-hours">${escape(SITE.hours).replace('; ', '<br>')}</p></div>
   </div>`;
 }
