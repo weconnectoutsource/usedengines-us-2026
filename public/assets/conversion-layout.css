@@ -208,3 +208,26 @@
   .warehouse-hero .ue-mini-grid,
   .warehouse-hero .ue-mini-caption { display: none; }
 }
+
+/* Keep the floating call pill clear of the Tawk.to chat bubble and its "We Are Here" badge (~140px wide, bottom-right). */
+.ue-floating-call { right: 156px; }
+
+/* Footer: one even row of compliance badges, then equal-sized review/payment tiles. */
+footer .footer-badges { align-items: center !important; gap: 20px 32px !important; padding: 24px 0 !important; border-top: 1px solid #ffffff20; }
+footer .footer-badges .trustpilot-widget { flex: 0 0 210px; width: 210px; min-height: 96px; }
+footer .footer-badges .trustpilot-widget iframe { display: block; }
+footer .footer-badges > a { display: inline-flex; align-items: center; }
+footer .footer-badges .AuthorizeNetSeal { display: inline-flex; align-items: center; }
+footer .footer-badges .AuthorizeNetSeal img { width: 72px; height: auto; }
+.ue-footer-trust { align-items: start; }
+.ue-footer-review-logos > a { box-sizing: border-box; width: 148px; height: 48px; min-height: 48px; min-width: 0; padding: 0 14px; }
+.ue-footer-payments ul { gap: 8px; }
+@media (min-width: 901px) {
+  .ue-footer-call { display: flex; flex-direction: column; align-items: flex-end; }
+  .ue-footer-call .btn { height: 48px; }
+}
+footer .footer-badges { margin-top: 24px; }
+@media (min-width: 651px) {
+  /* Leave room for the Tawk.to chat bubble in the bottom-right corner. */
+  footer .footer-bottom { padding-right: 150px; padding-bottom: 28px; }
+}
